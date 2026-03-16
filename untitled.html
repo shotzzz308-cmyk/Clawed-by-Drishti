@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clawed by Drishti - Custom Put-On Nails | Panchkula</title>
+    <style>
+        /* Black and Pink Theme */
+        :root {
+            --primary-black: #000000;
+            --accent-pink: #FF1493;
+            --soft-pink: #FFB6C1;
+            --dark-gray: #333333;
+            --light-gray: #f0f0f0;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: var(--primary-black);
+            background: linear-gradient(135deg, var(--primary-black) 0%, var(--accent-pink) 50%, var(--primary-black) 100%);
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.9);
+            color: var(--accent-pink);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(255, 20, 147, 0.3);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        . {
+            font-size: 2rem;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(255, 20, 147, 0.5);
+        }
+
+        .cta-button {
+            background: var(--accent-pink);
+            color: var(--primary-black);
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(255, 20, 147, 0.6);
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 2rem;
+            margin-top: 80px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 20px var(--accent-pink); }
+            to { text-shadow: 0 0 30px var(--accent-pink), 0 0 40px var(--accent-pink); }
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        .nails-showcase {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 3rem;
+        }
+
+        .nail-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 2rem;
+            width: 250px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 2px solid var(--accent-pink);
+        }
+
+        .nail-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .nail-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 1rem;
+        }
+
+        section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about, .services, .contact {
+            background: rgba(255, 255, 255, 0.95);
+            margin: 2rem auto;
+            border-radius: 20px;
+            padding: 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .about {
+            background: linear-gradient(45deg, var(--soft-pink), var(--accent-pink));
+            color: var(--primary-black);
+        }
+
+        h2 {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--accent-pink);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-item {
+            background: var(--primary-black);
+            color: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .service-item:hover {
+            background: var(--accent-pink);
+            color: var(--primary-black);
+            transform: scale(1.05);
+        }
+
+        .contact-form {
+            display: grid;
+            gap: 1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        input, textarea, button {
+            padding: 1rem;
+            border: 2px solid var(--accent-pink);
+            border-radius: 10px;
+            font-size: 1rem;
+        }
+
+        button {
+            background: var(--accent-pink);
+            color: var(--primary-black);
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: var(--primary-black);
+            color: var(--accent-pink);
+        }
+
+        footer {
+            background: var(--primary-black);
+            color: var(--accent-pink);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        .local-info {
+            text-align: center;
+            font-size: 1.2rem;
+            margin-top: 2rem;
+            color: var(--accent-pink);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .nails-showcase { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <nav>
+        <div class="logo">
+            <img src="/Internal storage/Pictures/WhatsApp/IMG-20260314-WA0003.jpg" 
+                 alt="" 
+                 style="height: 75px; width: auto; vertical-align: middle; margin-right: 24px; 
+                        border-radius: 24px; filter: drop-shadow(0 0 12px #FF1493);"><h2>
+            Clawed by Drishti</h2>
+        </div>
+        <a href="#contact" class="cta-button">Book Now</a>
+    </nav>
+</header>
+
+    <section class="hero">
+        <h1>Clawed by Drishti</h1>
+        <p>Custom Put-On Nails Tailored Just for You! <br>Black & Pink Glam in Panchkula & Beyond</p>
+        <div class="nails-showcase">
+            <div class="nail-card">
+                <img src="https://images.unsplash.com/photo-1574267432552-b56426b5f40f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Custom Pink Nails">
+                <h3>Custom Designs</h3>
+            </div>
+            <div class="nail-card">
+                <img src="https://images.unsplash.com/photo-1616464860144-5359c10f5b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Glitter Black Nails">
+                <h3>Premium Quality</h3>
+            </div>
+            <div class="nail-card">
+                <img src="https://images.unsplash.com/photo-1606313566614-9a67a82d9e73?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Personalized Nails">
+                <h3>Your Vision, Our Craft</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Clawed by Drishti</h2>
+        <p style="font-size: 1.2rem; text-align: center; max-width: 800px; margin: 0 auto;">
+            Drishti brings you stunning custom put-on nails with a fierce black & pink vibe! 
+            Perfectly personalized for every occasion. Starting in Panchkula, expanding to more locations soon. 
+            Get claws that turn heads!
+        </p>
+        <div class="local-info">
+            <strong>Serving Panchkula & Nearby Areas</strong><br>
+            Expanding Soon to More Locations!
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-item">
+                <h3> Full Customization</h3>
+                <p>Design your dream nails - colors, patterns, gems, anything!</p>
+            </div>
+            <div class="service-item">
+                <h3> Quick Turnaround</h3>
+                <p>Ready in 24-48 hours. Perfect for last-minute glam!</p>
+            </div>
+            <div class="service-item">
+                <h3>Affordable Luxury</h3>
+                <p>Premium quality at local prices. Starting at 500/set.</p>
+            </div>
+            <div class="service-item">
+                <h3> Home Delivery</h3>
+                <p>Free delivery in Panchkula. Expanding service areas soon!</p>
+            </div>
+        </div>
+    </section>
+<section id="contact" class="contact">
+    <h2>Get Your Custom Claws! </h2>
+    
+    <div style="background: linear-gradient(45deg, #FF1493, #FFB6C1); color: white; padding: 2rem; border-radius: 20px; text-align: center; margin-bottom: 2rem;">
+        <h3> Email Order Form</h3>
+        <p>Fill details → Email sent automatically → We reply within 1 hour!</p>
+    </div>
+    
+    <!-- 👇 PUT YOUR EMAIL ADDRESS HERE 👇 -->
+    <form class="contact-form" 
+          action="mailto:uvgupta26@gmail.com?subject=%20New%20Custom%20Nail%20Order%20from%20Panchkula" 
+          method="POST" 
+          enctype="text/plain"
+          target="_blank">
+          
+        <input type="text" name="%20Name" placeholder="Your Full Name" required>
+        <input type="tel" name="%20Phone" placeholder="Phone Number (WhatsApp)" required>
+        <input type="email" name="%20Email" placeholder="Your Email (Optional)">
+        <input type="text" name="%20Budget" placeholder="Budget (₹500 - ₹2000)">
+        <input type="text" name="%20Nail%20Length" placeholder="Length (Short/Medium/Long)">
+        <textarea name="%20Design%20Details" rows="5" 
+                  placeholder="Tell us your dream nails!
+Examples: 
+- Pink glitter with gems
+- Black French tips
+- Birthday special design
+- Office elegant look
+Any photos/references?"
+ required></textarea>
+        
+        <button type="submit" style="background: linear-gradient(45deg, #FF1493, #000); color: white; font-size: 1.2rem;">
+            Send Email Order Now!
+        </button>
+    </form>
+    
+    <div style="text-align: center; margin-top: 3rem; padding: 2rem; background: #f8f8f8; border-radius: 15px;">
+        <h3>Faster Option - WhatsApp Direct</h3>
+        <p><strong>Click to Chat:</strong> <a href="https://wa.me/919540293949" 
+           style="background: #25D366; color: white; padding: 1rem 2rem; border-radius: 25px; 
+                  font-weight: bold; text-decoration: none;" target="_blank">
+            WhatsApp +91-9540293949       </a></p>
+        <p style="font-size: 1.1rem; margin-top: 1rem;">
+            <strong>Panchkula & Nearby</strong> | Free Delivery | Ready in 24hrs!
+        </p>
+    </div>
+</section>
+  
+
+    <footer>
+        <p>&copy; 2024 Clawed by Drishti. All rights reserved. | Serving Panchkula with Love •</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Add scroll effect to header
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(0, 0, 0, 0.95)';
+            } else {
+                header.style.background = 'rgba(0, 0, 0, 0.9)';
+            }
+        });
+    </script>
+</body>
+</html>
+      </script>
+</body>
+</html>
+        cript>
+</body>
+</html>
+    >
+</body>
+</html>
+    /html>
